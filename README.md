@@ -11,7 +11,7 @@ abgesendet wird.
 
 1. Repo holen und Abhängigkeiten installieren:
    ```
-   git clone https://github.com/<dein-benutzername>/kicktipp-tipper.git
+   git clone https://github.com/campermann/kicktipp-tipper.git
    cd kicktipp-tipper
    pip install -r requirements.txt
    ```
@@ -102,3 +102,4 @@ Nützliche Optionen:
   die Nutzungsbedingungen von kicktipp beachten — Nutzung auf eigene Verantwortung.
 - `config.ini` und deine Tippdateien (`*.xlsx`) stehen in der `.gitignore` und
   landen nicht im Repository.
+- Lizenz: [MIT](LICENSE).
