@@ -1,0 +1,12 @@
+# Enthaelt echte Zugangsdaten -- niemals committen
+config.ini
+
+# Persoenliche Tippdateien
+*.xlsx
+
+# Debug-Ausgaben (--dump-html)
+*.html
+
+# Python
+__pycache__/
+*.pyc
